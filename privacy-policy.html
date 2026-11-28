@@ -17,7 +17,7 @@
   </header>
   <main id="main">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective: 2 November 2026 · Last updated: 3 November 2026</p>
+    <p class="meta">Effective: 2 November 2026 · Last updated: 28 November 2026</p>
     <p>Firebirdapps ("we", "us") provides Forms App, an independent Android application with package identifier <strong>com.firebirdapps.forms_app</strong>. This policy explains how information is handled when you use the app, contact us, or visit this site.</p>
     <div class="summary">Your live forms and responses are managed through Google's services. We do not operate a separate server that stores your Google Forms or answers. Firebase receives usage analytics, plus feedback messages only when you explicitly submit them.</div>
 
@@ -25,10 +25,10 @@
     <p>Forms App uses Google's sign-in and OAuth authorization flow. Your Google password is entered through Google, not collected by Forms App. The app accesses your account name, email address, account identifier, and authorization credentials to show the connected account and make authorized API requests.</p>
     <p>The current app requests the following permissions:</p>
     <ul>
-      <li><strong>Google Forms management (forms.body):</strong> read, create, and edit forms, questions, settings, and publication state.</li>
-      <li><strong>Google Forms response reading (forms.responses.readonly):</strong> display response answers, summaries, and available respondent information, and check for new responses.</li>
-      <li><strong>Google Drive access (drive):</strong> find existing forms in your account and manage their files, including copying, renaming, and moving forms to trash. This is a broad Drive permission; the app's workflows use it to manage Google Forms files.</li>
+      <li><strong>Google account identity (openid, userinfo.email, userinfo.profile):</strong> sign you in and identify the connected account using its identifier, name, email, and available profile picture.</li>
+      <li><strong>Access to specific files (drive.file):</strong> create and manage forms made through Forms App, and existing forms that you explicitly select using Google's file picker. For these authorized forms, the app can read and edit questions and settings, publish, read responses and summaries, check for new responses, copy, rename, and move files to trash.</li>
     </ul>
+    <p>The current version uses per-file authorization rather than requesting access to your entire Drive. Other existing forms appear in the app after you choose them through <strong>Add existing forms</strong>. Opening the picker uses Google's authorization interface; it grants access to the selected files. Access also depends on your permissions on each form. Older installed versions may have requested broader Forms and Drive permissions; you can revoke those grants in Google Account connections before connecting the current version.</p>
     <p>We use Google user data only to provide the form-management features you use. We do not sell it, use it for advertising, send it to Firebase Analytics, or use it to train artificial intelligence models. Forms App's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not give humans access to your Google API data except with your affirmative consent for specific support, where necessary for security or legal obligations, or as otherwise permitted by that policy.</p>
 
     <h2>2. Forms, answers, and exports</h2>
